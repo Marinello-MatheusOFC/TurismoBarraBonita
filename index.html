@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo Barra Bonita | Explore a Estância Turística</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Barra<span>Bonita</span></a>
+
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#atracoes" class="nav-link">Atrações</a>
+                <a href="#eventos" class="nav-link">Eventos</a>
+                <a href="#galeria" class="nav-link">Galeria</a>
+                <a href="#sobre" class="nav-link">Sobre</a>
+                <a href="#contato" class="nav-link">Contato</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#atracoes" class="btn-nav">Explorar</a>
+                <button class="menu-toggle" aria-label="Abrir Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <img src="img/first1.jpg"
+            alt="Rio Tietê em Barra Bonita" class="hero-media">
+
+        <div class="hero-content">
+            <h1 class="hero-title">Onde a natureza se encontra com a <span>história</span>.</h1>
+            <p class="hero-subtitle">Viva a experiência única do turismo fluvial, sinta a energia do Rio Tietê limpo e
+                encante-se com a hospitalidade da nossa gente.</p>
+            <div class="hero-buttons">
+                <a href="#atracoes" class="btn btn-primary">Agendar Passeio</a>
+                <a href="#sobre" class="btn btn-secondary">Conhecer a História</a>
+            </div>
+        </div>
+
+        <div class="scroll-down">
+            <span class="mouse">
+                <span class="wheel"></span>
+            </span>
+            <p>Role para explorar</p>
+        </div>
+    </section>
+
+    <section class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-item" data-reveal="bottom">
+                <div class="stat-icon"><i class="fa-solid fa-ship"></i></div>
+                <h3 class="stat-number" data-target="500000">0</h3>
+                <p class="stat-label">Turistas por ano</p>
+            </div>
+            <div class="stat-item" data-reveal="bottom" data-delay="100">
+                <div class="stat-icon"><i class="fa-solid fa-water"></i></div>
+                <h3 class="stat-number" data-target="100">0</h3>
+                <p class="stat-label">% de Navegabilidade</p>
+            </div>
+            <div class="stat-item" data-reveal="bottom" data-delay="200">
+                <div class="stat-icon"><i class="fa-solid fa-hotel"></i></div>
+                <h3 class="stat-number" data-target="45">0</h3>
+                <p class="stat-label">Pontos de Gastronomia & Hotelaria</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="atracoes" class="section-padding">
+        <div class="container">
+            <div class="section-header" data-reveal="left">
+                <span class="subtitle">O que fazer</span>
+                <h2 class="title">Destinos Imperdíveis</h2>
+            </div>
+
+            <div class="grid-cards">
+                <div class="card-3d" data-reveal="bottom">
+                    <div class="card-inner">
+                        <div class="card-image">
+                            <img src="img/eclusa.jpg"
+                                alt="Eclusa de Barra Bonita">
+                            <div class="card-tag">Mais Visitado</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Eclusa de Barra Bonita</h3>
+                            <p>A primeira eclusa da América Latina, o maior atrativo turístico
+                                 de Barra Bonita e símbolo da navegação no Rio Tietê.</p>
+                            <a href="#contato" class="card-link">Saber mais <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-3d" data-reveal="bottom" data-delay="100">
+                    <div class="card-inner">
+                        <div class="card-image">
+                            <img src="img/teleferico.jpg"
+                                alt="Teleférico">
+                        </div>
+                        <div class="card-body">
+                            <h3>Teleférico & Complexo</h3>
+                            <p>Desfrute de uma bela vista do Rio Tietê, um cenário ideal para passeios, contemplação e fotos memoráveis.</p>
+                            <a href="#contato" class="card-link">Saber mais <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-3d" data-reveal="bottom" data-delay="200">
+                    <div class="card-inner">
+                        <div class="card-image">
+                            <img src="img/ponte.jpg"
+                                alt="Memorial do Rio Tietê">
+                        </div>
+                        <div class="card-body">
+                            <h3>Rio Tietê</h3>
+                            <p>O principal cartão-postal de Barra Bonita, conhecido pelos passeios
+                                 de barco e pelas belas paisagens às margens do rio.</p>
+                            <a href="#contato" class="card-link">Saber mais <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="eventos" class="section-padding bg-alt">
+        <div class="container">
+            <div class="section-header text-center" data-reveal="top">
+                <span class="subtitle">Programação</span>
+                <h2 class="title">Calendário de Eventos</h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item left" data-reveal="left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="event-date">Janeiro / Fevereiro</span>
+                        <h3>Carnaval de Rua & Global</h3>
+                        <p>O tradicional carnaval de Barra Bonita atrai milhares de foliões com blocos regionais, shows
+                            ao vivo e muita segurança na avenida principal.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right" data-reveal="right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="event-date">Junho / Julho</span>
+                        <h3>Festival de Inverno</h3>
+                        <p>Gastronomia sofisticada, vinhos artesanais, apresentações de MPB, Jazz e Rock clássico na
+                            praça do artesanato com clima aconchegante.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item left" data-reveal="left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="event-date">Noite de Natal</span>
+                        <h3>Barco do Papai Noel & Luzes</h3>
+                        <p>O Rio Tietê se ilumina com barcos decorados e a chegada triunfal do Papai Noel navegando, um
+                            espetáculo visual único no estado.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="section-padding">
+        <div class="container">
+            <div class="section-header" data-reveal="left">
+                <span class="subtitle">Visualizar</span>
+                <h2 class="title">Galeria de Fotos</h2>
+            </div>
+
+            <div class="gallery-grid" id="gallery">
+                <div class="gallery-item" data-reveal="bottom">
+                    <img src="img/image 1.jpg"
+                        alt="Pôr do Sol no Rio" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-reveal="bottom" data-delay="100">
+                    <img src="img/image 2.jpg"
+                        alt="Passeio de Navio" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-reveal="bottom" data-delay="200">
+                    <img src="img/image3.jpg"
+                        alt="Praça do Artesanato" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+                </div>
+
+                <div class="gallery-item hidden">
+                    <img src="img/image 1.jpg"
+                        alt="Eclusagem Noturna" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+                </div>
+                <div class="gallery-item hidden">
+                    <img src="img/image 1.jpg"
+                        alt="Centro Histórico" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+                </div>
+                <div class="gallery-item hidden">
+                    <img src="img/image 1.jpg"
+                        alt="Pontilhão Ferroviário" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+                </div>
+            </div>
+
+            <div class="text-center margin-top-md" data-reveal="top">
+                <button id="btn-load-more" class="btn btn-secondary">Mostrar Mais Fotos</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="section-padding bg-alt">
+        <div class="container about-split">
+            <div class="about-image" data-reveal="left">
+                <img src="img/image4.jpg"
+                    alt="Vista aérea de Barra Bonita">
+                <div class="floating-badge">
+                    <h4>Estância</h4>
+                    <p>Turística desde 1966</p>
+                </div>
+            </div>
+
+            <div class="about-text" data-reveal="right">
+                <span class="subtitle">Nossa Essência</span>
+                <h2 class="title">A Simpatia do Interior com Estrutura de Grande Centro</h2>
+                <p>Nascida às margens do majestoso Rio Tietê, Barra Bonita se destaca nacionalmente pelo seu pioneirismo
+                    na integração da engenharia hidroviária com o lazer.</p>
+                <p>Nossas águas limpas contrariam o cenário da capital e dão vida a uma cadeia rica de hotéis,
+                    restaurantes de alta gastronomia, artesanatos em cerâmica e tecelagem, além dos famosos passeios de
+                    navio de grande porte.</p>
+
+                <div class="about-features">
+                    <div class="feat-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <div>
+                            <h4>Segurança Total</h4>
+                            <p>Uma das cidades mais calmas e seguras de São Paulo.</p>
+                        </div>
+                    </div>
+                    <div class="feat-item">
+                        <i class="fa-solid fa-leaf"></i>
+                        <div>
+                            <h4>Ecoturismo Sustentável</h4>
+                            <p>Preservação e contato direto com a fauna nativa do rio.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section-padding">
+        <div class="container contact-wrapper">
+            <div class="contact-info" data-reveal="left">
+                <span class="subtitle">Fale Conosco</span>
+                <h2 class="title">Planeje sua Viagem</h2>
+                <p>Dúvidas sobre horários de eclusagem, reservas de hotéis ou roteiros personalizados? Deixe sua
+                    mensagem e nossa equipe responderá em minutos.</p>
+
+                <ul class="contact-list">
+                    <li><i class="fa-solid fa-location-dot"></i> Av. Pedro Ometto, Centro - Barra Bonita / SP</li>
+                    <li><i class="fa-solid fa-phone"></i> (14) 3604-4000</li>
+                    <li><i class="fa-solid fa-envelope"></i> turismo@barrabonita.sp.gov.br</li>
+                </ul>
+            </div>
+
+            <div class="contact-form-container" data-reveal="right">
+                <form class="modern-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nome Completo</label>
+                        <input type="text" id="name" required placeholder="Ex: Leonardo Ferrari">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail Corporativo ou Pessoal</label>
+                        <input type="email" id="email" required placeholder="nome@exemplo.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Sua Mensagem</label>
+                        <textarea id="message" rows="4" required
+                            placeholder="Gostaria de saber os horários do passeio de barco..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo">Barra<span>Bonita</span></a>
+                <p>Portal independente de fomento ao turismo e desenvolvimento da Estância Turística de Barra Bonita.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#atracoes">Atrações</a></li>
+                    <li><a href="#eventos">Eventos</a></li>
+                    <li><a href="#sobre">História</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-legal">
+                <h4>Institucional</h4>
+                <ul>
+                    <li><a href="#">Guia do Turista</a></li>
+                    <li><a href="#">Hotéis Parceiros</a></li>
+                    <li><a href="#">Políticas de Privacidade</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Turismo Barra Bonita Layout Conceito. Desenvolvido para Portfólio Premium.</p>
+        </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="Visualização Expandida">
+        <div id="lightbox-caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
